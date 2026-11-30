@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ROAST = (
-    "Your AI assistant can write your emails, summarize books, and debug code, "
-    "but still says 'Good morning' at 7pm."
+    "Tech promised to save us time, so now we spend it updating apps, charging watches, "
+    "and telling the fridge it is not a therapist."
 )
 
 
